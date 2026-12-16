@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "document_name": "purchase_request.txt",
+  "document_sha256": "d90dd3a13126384a01dee35b15c20793fdb39aa178cbf1bf4b838febb7569f9a",
+  "signer": "Alice Khan",
+  "role": "Finance Manager",
+  "decision": "APPROVED",
+  "comment": "Within the Q4 budget.",
+  "signed_at": "2026-12-07T22:27:57+00:00",
+  "algorithm": "RSA-2048 / RSASSA-PSS / SHA-256",
+  "public_key_fingerprint": "c27975e04821a96fc4aff2a50d11d27d953cb0fd7494a545a98a6491c959465c",
+  "signature": "cphap81GOZOYCTDLd5HZB6cZZTqlWZwp3e1LwWI/3UTG5wML6DmtAOe3nSmXsH1Tf+81O/R1kgCeSqdj7rXpi52Px0Hk0H91D4myKqsJQHMh9IdKXpm/1hJ0tji0Gr6j2Bj0aHOzrU1ftfLOJeyqjXJVkDSUXsRdOZ7X6mWOzVU6o4k//KKtHVnRFoE195oth1NU5+ErF+gsL8CNlI/6pZNjOY3gFML85NFgYvHJWuoJWpAUgg/HoN+5qinUB89gddwCiMHi7wSu/kEbMqsTX7xGNcUjIsVIZTO1uu+QFAaJdIB2H6d1+7yTArQsh+c9zRPSkaZxsSqAQtjqbUMXlg=="
+}
